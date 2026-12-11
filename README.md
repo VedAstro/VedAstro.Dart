@@ -1,8 +1,14 @@
 # VedAstro Dart SDK
 
-**The official Dart client for the VedAstro Vedic astrology API.** Calculate birth charts, planetary
-positions, dashas, panchanga, compatibility and more — **685 calculations** from one dependency-light
-package.
+Use the VedAstro API to add Vedic birth charts, planetary positions, daily Panchanga, and compatibility reports to Dart apps.
+
+## What you can calculate
+
+- **Birth charts** with planetary positions, houses, and divisional charts.
+- **Daily Panchanga** with tithi, nakshatra, yoga, and karana.
+- **Planetary transits and Dasa periods** for a birth chart.
+- **Marriage compatibility** using traditional Kuta matching.
+- **Numerology** using birth, destiny, and name numbers.
 
 [![CI](https://github.com/VedAstro/VedAstro.Dart/actions/workflows/ci.yml/badge.svg)](https://github.com/VedAstro/VedAstro.Dart/actions/workflows/ci.yml)
 [![pub package](https://img.shields.io/pub/v/vedastro.svg)](https://pub.dev/packages/vedastro)
